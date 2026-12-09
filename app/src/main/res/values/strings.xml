@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Student Registration</string>
+
+    <!-- Departments Dropdown -->
+    <string-array name="departments_array">
+        <item>-- Select Department --</item>
+        <item>Computer Science</item>
+        <item>Information Technology</item>
+        <item>Electrical Engineering</item>
+        <item>Mechanical Engineering</item>
+        <item>Business &amp; Economics</item>
+    </string-array>
+
+    <!-- Courses Dropdown -->
+    <string-array name="courses_array">
+        <item>-- Select Course --</item>
+        <item>BSc. Computer Science</item>
+        <item>BSc. Information Technology</item>
+        <item>BSc. Software Engineering</item>
+        <item>BSc. Electrical &amp; Electronics Engineering</item>
+        <item>BSc. Mechanical Engineering</item>
+        <item>Bachelor of Commerce</item>
+    </string-array>
+
+    <!-- Hostel Locations Dropdown -->
+    <string-array name="hostel_locations_array">
+        <item>-- Select Hostel Location --</item>
+        <item>Internal Campus Hostels</item>
+        <item>Gate B - Phase 1</item>
+        <item>Gate B - Phase 2</item>
+        <item>Gate C Hostels</item>
+        <item>Town Hostels</item>
+    </string-array>
+
+    <!-- Room Types Dropdown -->
+    <string-array name="room_types_array">
+        <item>-- Select Room Type --</item>
+        <item>Bedsitter</item>
+        <item>1 Bedroom</item>
+        <item>2 Bedroom</item>
+        <item>Single Room</item>
+    </string-array>
+</resources>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootScrollViewPayment"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F4F6F9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="24dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fee Payment"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#0D2538"
+            android:gravity="center"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activity 4: M-Pesa Confirmation"
+            android:textSize="14sp"
+            android:textColor="#424242"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Student Summary Info -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/edit_text_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:id="@+id/tvStudentSummary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Student: Loading..."
+                android:textColor="#1A1A1A"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/tvIdSummary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ID Number: "
+                android:textColor="#616161"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- Phone Number Input -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="M-Pesa Phone Number (2547XXXXXXXX)"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A"
+            android:textSize="14sp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etMpesaPhone"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="e.g. 254712345678"
+            android:textColor="#1A1A1A"
+            android:textColorHint="#757575"
+            android:background="@drawable/edit_text_bg"
+            android:paddingHorizontal="14dp"
+            android:inputType="phone"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Fee Amount Input -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fee Amount (KES)"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A"
+            android:textSize="14sp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etFeeAmount"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="e.g. 1"
+            android:text="1"
+            android:textColor="#1A1A1A"
+            android:textColorHint="#757575"
+            android:background="@drawable/edit_text_bg"
+            android:paddingHorizontal="14dp"
+            android:inputType="number"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Payment Status Feedback Box -->
+        <TextView
+            android:id="@+id/tvPaymentStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Status: Pending Payment"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textColor="#E65100"
+            android:padding="12dp"
+            android:background="#FFF3E0"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Pay Button -->
+        <Button
+            android:id="@+id/btnPayNow"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Pay via M-Pesa STK Push"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2E7D32"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Confirm Registration & Save Button -->
+        <Button
+            android:id="@+id/btnConfirmRegistration"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Complete &amp; Submit Registration"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0066CC"
+            android:enabled="false" />
+
+    </LinearLayout>
+</ScrollView>

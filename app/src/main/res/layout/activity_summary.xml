@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootScrollViewSummary"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F4F6F9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Registration Summary"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#0D2538"
+            android:gravity="center"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Print &amp; View Student Records"
+            android:textSize="14sp"
+            android:textColor="#424242"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Lookup by ID Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <EditText
+                android:id="@+id/etSearchId"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:hint="Search Student ID"
+                android:inputType="number"
+                android:textColor="#1A1A1A"
+                android:textColorHint="#757575"
+                android:background="@drawable/edit_text_bg"
+                android:paddingHorizontal="14dp" />
+
+            <Button
+                android:id="@+id/btnSearch"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_marginStart="8dp"
+                android:text="Fetch"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#0D2538" />
+        </LinearLayout>
+
+        <!-- Current / Individual Student Summary Card -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Current Student Details"
+            android:textStyle="bold"
+            android:textColor="#0D2538"
+            android:textSize="15sp"
+            android:layout_marginBottom="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/edit_text_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/tvIndividualSummary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No student selected or loaded yet."
+                android:textColor="#1A1A1A"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp" />
+        </LinearLayout>
+
+        <!-- Action Button: Print Individual Student -->
+        <Button
+            android:id="@+id/btnPrintIndividual"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Print Individual Summary"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0066CC"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Divider line -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1.5dp"
+            android:background="#D1D5DB"
+            android:layout_marginBottom="20dp" />
+
+        <!-- All Students Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="All Registered Students"
+            android:textStyle="bold"
+            android:textColor="#0D2538"
+            android:textSize="15sp"
+            android:layout_marginBottom="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/edit_text_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/tvAllStudentsSummary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tap 'Load All' to retrieve database records..."
+                android:textColor="#1A1A1A"
+                android:textSize="13sp"
+                android:lineSpacingExtra="3dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btnLoadAll"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:text="Load All"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#455A64" />
+
+            <Button
+                android:id="@+id/btnPrintAll"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1.3"
+                android:layout_marginStart="6dp"
+                android:text="Print All Students"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#2E7D32" />
+        </LinearLayout>
+
+        <!-- New Registration / Reset Button -->
+        <Button
+            android:id="@+id/btnRegisterNew"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Register Another Student"
+            android:textSize="14sp"
+            android:textColor="#1A1A1A"
+            android:backgroundTint="#E0E0E0" />
+
+    </LinearLayout>
+</ScrollView>

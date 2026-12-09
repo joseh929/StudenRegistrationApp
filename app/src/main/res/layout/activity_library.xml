@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootScrollViewLibrary"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F4F6F9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="24dp">
+
+        <!-- Title Banner -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Library Book Request"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#0D2538"
+            android:gravity="center"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activity 2: Request Library Material"
+            android:textSize="14sp"
+            android:textColor="#424242"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Student ID (Read-only / Pre-filled from Activity 1 or editable) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student ID Number"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A"
+            android:textSize="14sp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etLibraryStudentId"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter Student IDNo"
+            android:textColor="#1A1A1A"
+            android:textColorHint="#757575"
+            android:background="@drawable/edit_text_bg"
+            android:paddingHorizontal="14dp"
+            android:inputType="number"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Book ISBN -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Book ISBN"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A"
+            android:textSize="14sp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etBookIsbn"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="e.g. 978-0134685991"
+            android:textColor="#1A1A1A"
+            android:textColorHint="#757575"
+            android:background="@drawable/edit_text_bg"
+            android:paddingHorizontal="14dp"
+            android:inputType="text"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Book Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Book Title"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A"
+            android:textSize="14sp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etBookTitle"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="e.g. Operating Systems: Three Easy Pieces"
+            android:textColor="#1A1A1A"
+            android:textColorHint="#757575"
+            android:background="@drawable/edit_text_bg"
+            android:paddingHorizontal="14dp"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Book Author -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Book Author"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A"
+            android:textSize="14sp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etBookAuthor"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="e.g. Remzi Arpaci-Dusseau"
+            android:textColor="#1A1A1A"
+            android:textColorHint="#757575"
+            android:background="@drawable/edit_text_bg"
+            android:paddingHorizontal="14dp"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Date Borrowed Picker -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Date Borrowed"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A"
+            android:textSize="14sp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etDateBorrowed"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Select date borrowed (YYYY-MM-DD)"
+            android:textColor="#1A1A1A"
+            android:textColorHint="#757575"
+            android:background="@drawable/edit_text_bg"
+            android:paddingHorizontal="14dp"
+            android:focusable="false"
+            android:clickable="true"
+            android:cursorVisible="false"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Date of Return Picker -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Date of Return"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A"
+            android:textSize="14sp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etDateReturn"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Select return date (YYYY-MM-DD)"
+            android:textColor="#1A1A1A"
+            android:textColorHint="#757575"
+            android:background="@drawable/edit_text_bg"
+            android:paddingHorizontal="14dp"
+            android:focusable="false"
+            android:clickable="true"
+            android:cursorVisible="false"
+            android:layout_marginBottom="28dp" />
+
+        <!-- Action Button -->
+        <Button
+            android:id="@+id/btnNextHostel"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Next: Hostel Booking"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0066CC" />
+
+    </LinearLayout>
+</ScrollView>
