@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "910298540163",
+    "project_id": "studentregistrationapp-24310",
+    "storage_bucket": "studentregistrationapp-24310.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:910298540163:android:517fa51829e1f41576d3b6",
+        "android_client_info": {
+          "package_name": "com.example.studentregistration"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVF_k_QsuoVxsqsrRex9EEaaGZ1rqfDOM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
